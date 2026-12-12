@@ -75,6 +75,8 @@ curl -sS -X POST https://compliance.bltech.tech/v1/convert/stripe-to-facturx \
 ## Remote MCP Server (27 Read-Only Tools for AI Agents)
 
 Connect Claude Code, OpenAI Codex, Cursor, Windsurf, or Gemini CLI directly to the stateless Streamable HTTP MCP server (`https://compliance.bltech.tech/mcp`):
+- **[Denmark NemHandel & Peppol BIS 3.0 API (`0184` CVR Mod-11)](https://compliance.bltech.tech/dk/nemhandel-cvr-peppol-api)** — Interactive Danish EN 16931 / NemHandel XML generator (`DKK`, 25% moms) & live OpenPeppol `0184` lookup.
+- **[Finland Verkkolasku / Finvoice & Peppol BIS 3.0 API (`0037` OVT, 25.5% ALV)](https://compliance.bltech.tech/fi/finvoice-peppol-ovt-api)** — Interactive Finnish OVT `0037` Mod-11 generator (`EUR`, 25.5% ALV) & live OpenPeppol `0037` lookup.
 - Docs & Interactive Runner: [https://compliance.bltech.tech/docs/api](https://compliance.bltech.tech/docs/api)
 - Remote MCP & SDK Kits: [usernamap/eu-b2b-compliance-mcp](https://github.com/usernamap/eu-b2b-compliance-mcp)
 - Production Plans (Free Sandbox -> 9 €/mo Indie -> 19 € 5k Pack -> 29 €/mo Starter): [https://compliance.bltech.tech/pricing](https://compliance.bltech.tech/pricing)
